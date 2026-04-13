@@ -1,0 +1,66 @@
+{
+  "gst_certificate": {
+    "gstin": "09AJLPA7670C1Z9",
+    "legal_name": "Irshad Ali",
+    "trade_name": "N R Trading Co",
+    "constitution": "Proprietorship",
+    "status": "Active",
+    "address": "Kh no 620, Man loni rod lo, LONI, Tilla shahbazpur, Banthla, Ghaziabad, Uttar Pradesh, 201102",
+    "additional_places_count": 0,
+    "extraction_method": "text"
+  },
+  "aadhaar_card": {
+    "aadhaar_number": "412096770157",
+    "name": "Irshad Ali",
+    "dob": "01/04/1979",
+    "gender": "Male"
+  },
+  "pan_card": {
+    "pan_number": "AJLPA7670C",
+    "name": "Irshad Ali",
+    "fathers_name": "Bashiruddin",
+    "dob": null
+  },
+  "gst_portal_bank": {
+    "account_number": "920020057568736",
+    "bank_name": "Axis Bank",
+    "ifsc": null
+  },
+  "cheque": {
+    "account_number": "920020057568736",
+    "ifsc": "UTIB0001145",
+    "bank_name": null
+  },
+  "filing_frequency": {
+    "gstin": "09AJLPA7670C1Z9",
+    "frequencies_found": [
+      "Monthly"
+    ],
+    "decision": "ACCEPT",
+    "reason": "Taxpayer files GST returns monthly — meets filing frequency requirement."
+  },
+  "cross_validation": [
+    {
+      "check": "PAN matches GSTIN",
+      "passed": true,
+      "detail": "GSTIN embedded PAN=AJLPA7670C | PAN card=AJLPA7670C"
+    },
+    {
+      "check": "Name matches: Aadhaar vs PAN",
+      "passed": true,
+      "detail": "Aadhaar=IRSHAD ALI | PAN=IRSHAD ALI"
+    },
+    {
+      "check": "Bank account: Portal vs Cheque",
+      "passed": true,
+      "detail": "Portal=920020057568736 | Cheque=920020057568736"
+    },
+    {
+      "check": "Filing frequency gate",
+      "passed": true,
+      "detail": "Taxpayer files GST returns monthly — meets filing frequency requirement."
+    }
+  ],
+  "application_status": "APPROVED",
+  "rejection_reasons": []
+}

@@ -1,0 +1,65 @@
+=====================================================
+  KYC EXTRACTION SYSTEM - HOW TO RUN
+  For: IRSHAD ALI / N R Trading Co
+=====================================================
+
+STEP 1 — Put ALL these files in ONE folder (e.g. C:\kyc_system\):
+  Python files:
+    master_extractor.py
+    extractor.py
+    parser.py
+    utils.py
+    aadhaar_parser.py
+    pan_parser.py
+    bank_parser.py
+    filing_validator.py
+    geotag_parser.py
+
+  PDF files (rename exactly like this):
+    GST_CERTIFICATE-3.pdf   <- your GST certificate
+    aaa.pdf                 <- your Aadhaar card PDF
+    pan.pdf                 <- your PAN card PDF
+    portal.pdf              <- your GST portal bank screenshot PDF
+    cheque.pdf              <- your cheque PDF
+
+STEP 2 — Install Python (if not already installed):
+  Go to: https://python.org/downloads
+  Download Python 3.10 or above
+  During install: TICK "Add Python to PATH"
+
+STEP 3 — Open Command Prompt in your folder:
+  Press Windows+R, type cmd, press Enter
+  Then type:
+    cd C:\kyc_system
+
+STEP 4 — Install required library:
+  pip install pdfplumber pytesseract Pillow pdf2image
+
+STEP 5 — Install Tesseract OCR (for image PDFs):
+  Download from: https://github.com/UB-Mannheim/tesseract/wiki
+  Install it. Default path: C:\Program Files\Tesseract-OCR\tesseract.exe
+
+STEP 6 — Run the system:
+  python master_extractor.py
+
+STEP 7 — Check output:
+  Results print to screen AND save to: kyc_result.json
+
+=====================================================
+  YOUR DOCUMENT DATA (extracted from your PDFs)
+=====================================================
+  Aadhaar:  Irshad Ali | 4120 9677 0157 | DOB: 01/04/1979 | Male
+  PAN:      AJLPA7670C | Irshad Ali | Father: Bashiruddin | DOB: 01/04/1979
+  GST:      09AJLPA7670C1Z9 | N R Trading Co | Proprietorship | Active
+  Bank:     Axis Bank | A/C: 920020057568736 | IFSC: UTIB0001145
+  Filing:   Monthly -> ACCEPT
+  Result:   APPROVED (PAN matches GSTIN, DOB matches, Bank accounts match)
+
+=====================================================
+  COMMON ERRORS AND FIXES
+=====================================================
+  "python not recognized"     -> Reinstall Python with "Add to PATH" ticked
+  "No module named pdfplumber"-> Run: pip install pdfplumber
+  "TesseractNotFoundError"    -> Install Tesseract from link above
+  "MISSING: aaa.pdf"          -> Rename your Aadhaar PDF to exactly "aaa.pdf"
+  "MISSING: GST_CERTIFICATE"  -> Rename your GST PDF to "GST_CERTIFICATE-3.pdf"
